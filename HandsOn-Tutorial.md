@@ -42,15 +42,15 @@ Let's start by getting some information about the DotBots connected to the contr
 The `controller/dotbots` REST endpoint returns the list of available DotBots. Let's try this one!
 You should get something like:
 ```json
-[{'address': '5fc92042d8e9f190',
-  'application': 0,
-  'swarm': '0000',
-  'status': 0,
-  'mode': 0,
-  'last_seen': 1688717778.3574152,
-  'waypoints': [],
-  'waypoints_threshold': 40,
-  'position_history': []},
+[{"address": "5fc92042d8e9f190",
+  "application": 0,
+  "swarm": "0000",
+  "status": 0,
+  "mode": 0,
+  "last_seen": 1688717778.3574152,
+  "waypoints": [],
+  "waypoints_threshold": 40,
+  "position_history": []},
   ...
   ]
 ```
