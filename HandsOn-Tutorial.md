@@ -33,9 +33,11 @@ import requests
 
 get_endpoint = "GET/ENDPOINT"  # edit this line with the endpoint you want to query
 
-requests.get(
-    f"https://37cd-128-93-64-23.ngrok-free.app/{get_endpoint}"
-).json()
+print(
+    requests.get(
+        f"https://37cd-128-93-64-23.ngrok-free.app/{get_endpoint}"
+    ).json()
+)
 ```
 
 Let's start by getting some information about the DotBots connected to the controller.
@@ -141,7 +143,7 @@ import requests
 
 ADDRESS = "DOTBOT_ADDRESS_HERE"  # edit this line with the DotBot address you want to control
 WAYPOINTS = {
-    waypoints: [
+    "waypoints": [
         {"x": 0.2, "y": 0.2, "z": 0},
         {"x": 0.8, "y": 0.8, "z": 0},
     ],
